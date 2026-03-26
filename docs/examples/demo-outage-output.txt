@@ -1,0 +1,33 @@
+[walkthrough] Starting guided demo.
+[walkthrough] This walkthrough is optimized for a 2-3 minute portfolio or interview explanation.
+[walkthrough] Step 1: ensure the lab is healthy.
+[demo] Ensuring the lab is up and healthy.
+[walkthrough] Step 2: run the most relevant scenario: Dependency outage.
+[demo] Scenario: Dependency outage
+[demo] Description: The backend container is stopped to simulate a hard dependency outage.
+[demo] Expected outcome: The app should return a controlled connect error while diagnostics capture the stopped-service state.
+[demo] Stopping mock-service to simulate a dependency outage.
+[demo] Observed response:
+{
+  "body": {
+    "attempts": 1,
+    "backend_url": "http://mock-service:8081",
+    "failure_type": "connect_error",
+    "message": "Backend request could not be completed.",
+    "status": "error"
+  },
+  "ok": false,
+  "status_code": 502
+}
+[demo] Collecting diagnostics bundle into artifacts/diagnostics/20260326T101214Z-demo-outage
+[walkthrough] Step 3: restore the lab so the repo remains ready for the next demo.
+[demo] Restoring the lab to a healthy state.
+[walkthrough] Step 4: open the generated diagnostics and explain what failed, how it was detected, and what evidence was collected.
+[walkthrough] Open these files next to explain the result clearly:
+[walkthrough] 1. artifacts/diagnostics/20260326T101214Z-demo-outage/bundle-summary.md
+[walkthrough] 2. artifacts/diagnostics/20260326T101214Z-demo-outage/metadata.json
+[walkthrough] 3. artifacts/diagnostics/20260326T101214Z-demo-outage/commands/docker-compose-ps.txt
+[walkthrough] 4. artifacts/diagnostics/20260326T101214Z-demo-outage/services/app.log
+[walkthrough] 5. artifacts/diagnostics/20260326T101214Z-demo-outage/runtime/mock-health.json
+[walkthrough] Guided demo completed.
+

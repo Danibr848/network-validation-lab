@@ -1,0 +1,23 @@
+artifacts/diagnostics/20260326T101214Z-demo-outage/
+|-- bundle-summary.md
+|-- metadata.json
+|-- commands/
+|   |-- docker-compose-config.txt
+|   |-- docker-compose-logs.txt
+|   `-- docker-compose-ps.txt
+|-- services/
+|   |-- app.log
+|   |-- client.log
+|   `-- mock-service.log
+|-- runtime/
+|   |-- app-health.json
+|   |-- app-runtime-config.json
+|   |-- client-getent-hosts.txt
+|   |-- client-networking.txt
+|   |-- client-nslookup.txt
+|   |-- client-resolv-conf.txt
+|   |-- mock-behavior.json
+|   `-- mock-health.json
+`-- captures/
+    `-- 20260326T101214Z-demo-outage.pcap
+
