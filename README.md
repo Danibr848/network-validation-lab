@@ -366,28 +366,6 @@ The GitHub Actions workflow:
 
 This keeps the automation realistic without turning the project into an over-engineered platform.
 
-## How I would explain this project in an interview
-
-I would describe it as a compact systems-validation lab rather than a generic test repo. The key point is that it demonstrates how I validate service behavior under controlled failure conditions and how I preserve evidence for troubleshooting. I would walk through one demo, usually `make demo-walkthrough` or `make demo-outage`, show the structured response from `app`, then open the generated diagnostics bundle and explain how `docker compose ps`, service logs, runtime snapshots, and optional packet captures help isolate the issue.
-
-The second point I would emphasize is design tradeoff. I chose deterministic service-level fault injection over more complex network emulation so the project remains reproducible, easy to run locally, and stable in CI. That is a practical engineering decision, not a shortcut.
-
-## Portfolio Value
-
-This repository is intended to position you as someone who can:
-
-- build reproducible validation environments
-- design meaningful integration tests
-- reason about retries, timeouts, DNS, and service degradation
-- automate diagnostics instead of relying on manual debugging
-- communicate technical behavior clearly through logs, summaries, and documentation
-
-## Reusable CV Phrasing
-
-- Built a reproducible Docker-based validation lab to test latency, outage, retry, DNS, and degradation scenarios end to end.
-- Implemented automated diagnostics collection for integration failures, including compose state, service logs, runtime snapshots, and optional packet captures.
-- Designed a portfolio-ready systems-validation project demonstrating QA automation, troubleshooting, and network-aware test design.
-
 ## Roadmap
 
 These are future enhancements, not blockers for the current repo:
